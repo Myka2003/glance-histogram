@@ -1,0 +1,8 @@
+type: custom-api
+title: 区间分布
+url: ${VISUAL_SOURCE_URL}
+cache: 15m
+options:
+  histogramPath: buckets
+template: |
+  $include: ../components/public/histogram.txt
